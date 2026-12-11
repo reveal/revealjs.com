@@ -22,6 +22,12 @@ Note: This feature has only been confirmed to work in [Google Chrome](https://go
 
 ![Chrome Print Settings](https://s3.amazonaws.com/hakim-static/reveal-js/pdf-print-settings-2.png)
 
+## Presentations inside an iframe
+
+Open the presentation URL directly and add `print-pdf` to that URL. Printing the page that contains the iframe can clip the slides and include the surrounding page.
+
+If you're sharing a public deck, try the direct print URL in a fresh Chrome profile or [a separate Chrome desktop](https://cloudbrowser.tv/browser-in-browser) to see what the recipient can export.
+
 ## Speaker Notes
 
 Your [speaker notes](/speaker-view/) can be included in the PDF export by enabling the `showNotes`.
