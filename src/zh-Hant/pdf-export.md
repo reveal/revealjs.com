@@ -22,6 +22,12 @@ layout: default
 
 ![Chrome Print Settings](https://s3.amazonaws.com/hakim-static/reveal-js/pdf-print-settings-2.png)
 
+## 嵌入 iframe 的簡報
+
+直接開啟簡報網址，並在該網址加上 `print-pdf`。列印包含 iframe 的網頁可能會截斷投影片，也可能把外層網頁的內容一起列印出來。
+
+分享公開簡報前，可以用新的 Chrome 設定檔或[獨立的 Chrome 桌面](https://cloudbrowser.tv/browser-in-browser)開啟直接列印的網址，確認接收者能匯出哪些內容。
+
 ## 演講者筆記
 
 你的[演講者筆記](/zh-hant/speaker-view/)可以通過啟用 `showNotes` 選項包含在輸出的 PDF 中。
